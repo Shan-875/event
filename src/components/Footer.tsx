@@ -5,14 +5,15 @@ import ieee from "@/assets/ieee.png";
 import ies from "@/assets/ies.png";
 import isb from "@/assets/isb.png";
 import yuva from "@/assets/yuva.png";
+import { programImages } from "@/lib/programImages";
 
 const sponsorLogos = [
   { src: ies, alt: "IEEE Industrial Electronics Society" },
   { src: asces, alt: "ASCES" },
   { src: isb, alt: "IEEE ISB" },
   { src: yuva, alt: "Yuva" },
-  { src: "mtts-logo.png.PNG", alt: "IEEE Microwave Theory & Technology Society (MTT-S)" },
-  { src: "IMG_4352.PNG", alt: "Collaboration Partner" },
+  { src: programImages.other.evensiaLogo, alt: "Evensia Logo" },
+  { src: programImages.other.logoWhite, alt: "IEEE SB CE Munnar" },
 ];
 
 export const Footer = () => {

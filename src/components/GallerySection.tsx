@@ -9,18 +9,8 @@ const galleryImages = [
   { id: 2, alt: "Event glimpse", src: programImages.gallery[1] },
   { id: 3, alt: "Scenic Munnar", src: programImages.gallery[2] },
   { id: 4, alt: "Campfire night", src: programImages.gallery[3] },
-  {
-    id: 5,
-    alt: "Embedded systems workshop",
-    src: `${import.meta.env.BASE_URL}embedded-workshop.jpg`,
-    fallback: `${import.meta.env.BASE_URL}embedded-workshop.jpg.jpeg`,
-  },
-  {
-    id: 6,
-    alt: "Game development workshop",
-    src: `${import.meta.env.BASE_URL}game-dev-workshop.jpg`,
-    fallback: `${import.meta.env.BASE_URL}game-dev-workshop.jpg.jpeg`,
-  },
+  { id: 5, alt: "Photography workshop", src: programImages.workshops.photography },
+  { id: 6, alt: "AR/VR workshop", src: programImages.workshops.arVr },
 ];
 
 export const GallerySection = () => {
@@ -67,7 +57,7 @@ export const GallerySection = () => {
                 alt={image.alt}
                 className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 onError={(e) => {
-                  const f = (image as any).fallback || `${import.meta.env.BASE_URL}placeholder.svg`;
+                  const f = `${import.meta.env.BASE_URL}placeholder.svg`;
                   e.currentTarget.src = f;
                 }}
               />

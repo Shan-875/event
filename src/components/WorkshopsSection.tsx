@@ -5,8 +5,7 @@ import { programImages } from "@/lib/programImages";
 const workshops = [
   {
     icon: Cpu,
-    image: "embedded-workshop.jpg",
-    imageAlt: "embedded-workshop.jpg.jpeg",
+    image: programImages.workshops.photography,
     title: "Embedded Systems Workshop",
     description:
       "Introduction to microcontrollers and real-time systems. Get hands-on with ESP32 to build and control a smart car through your phone.",
@@ -16,8 +15,7 @@ const workshops = [
   },
   {
     icon: Gamepad2,
-    image: "game-dev-workshop.jpg",
-    imageAlt: "game-dev-workshop.jpg.jpeg",
+    image: programImages.workshops.arVr,
     title: "Game Development Workshop",
     description:
       "Create your own 3D games using Unity. Learn models, objects, and scripting while designing and building interactive environments.",
@@ -93,9 +91,7 @@ export const WorkshopsSection = () => {
                       alt={workshop.title}
                       className="w-full h-full object-cover"
                       onError={(e) => {
-                        const alt = workshop.imageAlt
-                          ? `${import.meta.env.BASE_URL}${workshop.imageAlt}`
-                          : `${import.meta.env.BASE_URL}placeholder.svg`;
+                        const alt = `${import.meta.env.BASE_URL}placeholder.svg`;
                         e.currentTarget.src = alt;
                       }}
                     />
